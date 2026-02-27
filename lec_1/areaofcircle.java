@@ -1,9 +1,9 @@
-package lec1;
+package lec_1;
 
 import java.util.Scanner;
 
 public class areaofcircle {
-    static void main(String[] args) {
+    static void main() {
         //AREA of circle = pi*r*r
         Scanner sc = new Scanner(System.in);
         System.out.println("enter radius ");

@@ -1,9 +1,9 @@
-package lec2;
+package lec_2;
 
 import java.util.Scanner;
 
 public class even_or_odd {
-    static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the no");
 

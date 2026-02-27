@@ -1,9 +1,9 @@
-package lec2;
+package lec_2;
 
 import java.util.Scanner;
 
 public class HWlec2 {
-    static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         System.out.println("enter no " );
     int n = sc.nextInt();
@@ -14,3 +14,4 @@ public class HWlec2 {
         System.out.println("not ");
     }
 }
+

@@ -1,9 +1,9 @@
-package lec1;
+package lec_1;
 
 import java.util.Scanner;
 
 public class hw_sqr {
-    static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         System.out.println("enter no ");
         double number= sc.nextDouble();

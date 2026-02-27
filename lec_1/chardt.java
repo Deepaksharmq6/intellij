@@ -1,7 +1,7 @@
-package lec1;
+package lec_1;
 
 public class chardt {
-    static void main(String[] args) {
+    static void main() {
         // typecastimg
 //
 //        char name= 'D';

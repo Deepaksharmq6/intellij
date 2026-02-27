@@ -1,7 +1,7 @@
-package lec1;
+package lec_1;
 
 public class divisionofDT {
-    static void main(String[] args) {
+    static void main() {
         double x = 5.0/2.0;
         System.out.println(x);
 

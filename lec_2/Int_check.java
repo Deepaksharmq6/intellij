@@ -1,9 +1,9 @@
-package lec2;
+package lec_2;
 
 import java.util.Scanner;
 
 public class Int_check {
-    static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         double n = sc.nextDouble();
         int x =(int)n;

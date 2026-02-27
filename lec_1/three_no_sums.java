@@ -1,9 +1,9 @@
-package lec1;
+package lec_1;
 
 import java.util.Scanner;
 
 public class three_no_sums {
-    static void main(String[] args) {
+    static void main() {
         System.out.println("enter teh three nos ");
         Scanner sc= new Scanner(System.in);
         double number1 =sc.nextDouble();

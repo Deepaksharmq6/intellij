@@ -1,4 +1,4 @@
-package lec1;
+package lec_1;
 
 public class atmoperations {
     static void main() {
